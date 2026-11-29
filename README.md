@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Security Assessment Report - Mediroza General Hospital
 
 **Target:** https://medirozahospital.com
@@ -7,7 +6,7 @@
 
 **Updated:** 22 November 2026
 
-**Tester:** R.M. Naduni Umeda
+**Tester:** Himanshu Raj
 
 **Batch:** B084 - NETWORKWALKS Cybersecurity Internship
 
