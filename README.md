@@ -283,7 +283,6 @@ A massive shoutout and thank you to Sir Waqas Karim (CCIE) for your incredible m
 
 Feeling proud of this milestone and ready for the next challenge!
 
-*- R.M. Naduni Umeda | Batch B084*
+
 =======
 # NetworkWalks-Internship-W4
->>>>>>> faaf1a4cd46bd58a9d7e51241dc873354a78f932
